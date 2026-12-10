@@ -1,9 +1,9 @@
 {
-  "name": "CryoCalc Pro Source",
+  "name": "CryoZin PRO",
   "identifier": "com.zinnour.cryocalc.source",
   "apps": [
     {
-      "name": "CryoCalc Pro",
+      "name": "CryoZin PRO",
       "bundleIdentifier": "ضع_المعرف_هنا",
       "developerName": "Eng. Ahmed Zinnour",
       "localizedDescription": "حاسبة التبريد والغرف الباردة واللوحات الكهربائية مع وضع المبتدئ والدليل الشامل.",
@@ -11,14 +11,14 @@
       "version": "5.8.0",
       "versionDate": "2026-12-09",
       "versionDescription": "إضافة وضع المبتدئ السهل والدليل الشامل من 5 مستويات.",
-      "downloadURL": "https://github.com/aekziou83/CryoCalc-Pro-Releases/releases/download/v5.8.0/CryoCalc-Pro-v5.8.0-iOS-Unsigned.ipa",
+      "downloadURL": "https://github.com/aekziou83/CryoCalc-Pro-Releases/releases/download/v5.8.0/CryoZin-PRO-v5.8.0-iOS-Unsigned.ipa",
       "size": 25000000,
       "versions": [
         {
           "version": "5.8.0",
           "date": "2026-12-09",
           "localizedDescription": "إضافة وضع المبتدئ السهل والدليل الشامل من 5 مستويات.",
-          "downloadURL": "https://github.com/aekziou83/CryoCalc-Pro-Releases/releases/download/v5.8.0/CryoCalc-Pro-v5.8.0-iOS-Unsigned.ipa",
+          "downloadURL": "https://github.com/aekziou83/CryoCalc-Pro-Releases/releases/download/v5.8.0/CryoZin-PRO-v5.8.0-iOS-Unsigned.ipa",
           "size": 25000000
         }
       ]
