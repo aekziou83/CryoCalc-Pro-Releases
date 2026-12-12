@@ -12319,10 +12319,10 @@ uH:function uH(a,b){this.a=a
 this.b=b},
 atq:function atq(a){var _=this
 _.a=a
-_.b="https://zinnour-portal-default-rtdb.europe-west1.firebasedatabase.app"
-_.c="room_01"
+_.b="https://cryozin-iot-default-rtdb.europe-west1.firebasedatabase.app"
+_.c="room_test_01"
 _.d=""
-_.e=6
+_.e=10
 _.f=7.5
 _.r=6},
 Y1:function Y1(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,a0,a1,a2,a3,a4,a5,a6,a7,a8,a9,b0,b1,b2,b3,b4,b5,b6,b7,b8,b9,c0,c1,c2,c3,c4,c5,c6,c7,c8){var _=this
@@ -64435,7 +64435,7 @@ if(n.length===0)return null
 if(!B.q.bT(n,"https://")&&!B.q.bT(n,"http://"))return null
 if(q.a===B.vK)return A.aAq(n)
 p=B.q.aJ(q.c)
-if(p.length===0)s="room_01"
+if(p.length===0)s="room_test_01"
 else{o=A.cp("[^a-zA-Z0-9_\\-]",!0,!1)
 s=A.aX(p,o,"_")}r=B.q.aJ(q.d)
 p=n+"/coldrooms/"+s
